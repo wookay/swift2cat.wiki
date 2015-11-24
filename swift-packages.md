@@ -8,6 +8,12 @@ https://www.mikeash.com/pyblog/friday-qa-2014-08-29-swift-memory-dumping.html
 Protocols for your every day iOS needs
 https://github.com/cconeil/Standard-Template-Protocols
 
+Powerful text framework for iOS to display and edit rich text.
+https://github.com/ibireme/YYText
+
+:smirk: How Swift standard types and classes were supposed to work.
+https://github.com/goktugyil/EZSwiftExtensions
+
 Crypto related functions and helpers for Swift
 https://github.com/krzyzanowskim/CryptoSwift
 
