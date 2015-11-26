@@ -1,6 +1,9 @@
 Elegant HTTP Networking in Swift
 https://github.com/Alamofire/Alamofire
 
+PoC of function hooking in Swift 
+https://github.com/rodionovd/SWRoute
+
 memorydumper
 https://github.com/mikeash/memorydumper
 https://www.mikeash.com/pyblog/friday-qa-2014-08-29-swift-memory-dumping.html
