@@ -18,6 +18,9 @@ http://swiftunboxed.com/protocols/CustomPlaygroundQuickLookable/
 Powerful text framework for iOS to display and edit rich text.
 https://github.com/ibireme/YYText
 
+A simple wrapper view for UITextView that can display Furiganas.
+https://github.com/lingochamp/FuriganaTextView
+
 :smirk: How Swift standard types and classes were supposed to work.
 https://github.com/goktugyil/EZSwiftExtensions
 
